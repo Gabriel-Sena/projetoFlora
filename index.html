@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flora - Nossa Princesinha</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page-container">
+      <div class="container">
+        <div class="header-section">
+          <div class="logo-container">
+            <i class="fas fa-baby icon"></i>
+            <h1 class="main-title">Flora</h1>
+            <i class="fas fa-baby icon"></i>
+          </div>
+          <p class="subtitle">Nossa pequena princesa está chegando</p>
+        </div>
+
+        <div class="image-section">
+          <div class="image-container">
+            <div class="image-wrapper">
+              <img
+                src="assets/foto-deles.jpg"
+                alt="Casal esperando bebê segurando sapatinhos"
+                class="main-image"
+              />
+            </div>
+            <div class="floating-decoration top-right">
+              <i class="fas fa-baby"></i>
+            </div>
+            <div class="floating-decoration bottom-left">
+              <i class="fas fa-heart"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="countdown-section">
+          <div class="countdown-card">
+            <div class="countdown-header">
+              <h2>Faltam</h2>
+            </div>
+
+            <div class="countdown-grid">
+              <div class="countdown-item pink">
+                <div class="countdown-number" id="days">0</div>
+                <div class="countdown-label">Dias</div>
+              </div>
+              <div class="countdown-item purple">
+                <div class="countdown-number" id="hours">0</div>
+                <div class="countdown-label">Horas</div>
+              </div>
+              <div class="countdown-item blue">
+                <div class="countdown-number" id="minutes">0</div>
+                <div class="countdown-label">Minutos</div>
+              </div>
+              <div class="countdown-item rose">
+                <div class="countdown-number" id="seconds">0</div>
+                <div class="countdown-label">Segundos</div>
+              </div>
+            </div>
+
+            <div class="phrase-section">
+              <div class="phrase-card">
+                <p id="dailyPhrase" class="daily-phrase"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="welcome-section">
+          <div class="welcome-card">
+            <p class="welcome-text">
+              Bem-vindos ao cantinho especial da Flora! 💕
+              <br />
+              Aqui vocês podem acompanhar nossa jornada até a chegada da nossa
+              princesinha.
+            </p>
+          </div>
+        </div>
+
+        <div class="decoration-dots">
+          <div class="dot dot-1"></div>
+          <div class="dot dot-2"></div>
+          <div class="dot dot-3"></div>
+          <div class="dot dot-4"></div>
+          <div class="dot dot-5"></div>
+          <div class="dot dot-6"></div>
+          <div class="dot dot-7"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+  <script>
+    // Inicializar contador quando a página carregar
+    document.addEventListener("DOMContentLoaded", function () {
+      initCountdown();
+    });
+  </script>
+</html>
